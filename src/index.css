@@ -1,0 +1,22 @@
+@import 'tailwindcss';
+
+/* Design tokens derived from docs/design-reference.png */
+@theme {
+  --color-brand-50: #eff6ff;
+  --color-brand-600: #2563eb;
+  --color-brand-700: #1d4ed8;
+
+  --color-status-open: #2563eb;
+  --color-status-progress: #b45309;
+  --color-status-resolved: #15803d;
+  --color-status-closed: #64748b;
+
+  --color-priority-critical: #b91c1c;
+  --color-priority-high: #c2410c;
+  --color-priority-medium: #1d4ed8;
+  --color-priority-low: #64748b;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased;
+}
