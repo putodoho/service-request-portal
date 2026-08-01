@@ -40,9 +40,9 @@ describe('RequestsListPage', () => {
 
     await user.type(screen.getByRole('searchbox'), 'alice');
 
-    await waitFor(() => {
-      expect(screen.getByText(/Showing 1–5 of 5/)).toBeInTheDocument();
-    });
+ await waitFor(() => {
+  expect(screen.getByText(/Showing 1–5 of 5/)).toBeInTheDocument();
+});
     const table = screen.getByRole('table');
     expect(within(table).getAllByText('Alice Johnson').length).toBeGreaterThan(0);
     expect(within(table).queryByText('Bob Smith')).not.toBeInTheDocument();
