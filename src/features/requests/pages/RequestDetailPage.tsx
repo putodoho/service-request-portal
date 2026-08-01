@@ -5,6 +5,7 @@ import { ApiError } from '../../../shared/api/client';
 import { ErrorState } from '../../../shared/components/ErrorState';
 import { formatDateTime } from '../../../shared/utils/formatDate';
 import { allowedTransitions } from '../statusTransitions';
+import { STATUS_LABELS } from '../labels';
 import { transitionActionLabel } from '../transitionLabels';
 import { useRequestQuery } from '../hooks/useRequestQuery';
 import { useUpdateStatusMutation } from '../hooks/useUpdateStatusMutation';
@@ -19,6 +20,7 @@ export function RequestDetailPage() {
   const [pendingTransition, setPendingTransition] =
     useState<ServiceRequestStatus | null>(null);
   const [hasConflict, setHasConflict] = useState(false);
+  const [announcement, setAnnouncement] = useState('');
 
   if (isPending) {
     return (
@@ -63,7 +65,10 @@ export function RequestDetailPage() {
         ...(note ? { note } : {}),
       },
       {
-        onSuccess: () => setPendingTransition(null),
+        onSuccess: (updated) => {
+          setPendingTransition(null);
+          setAnnouncement(`Status updated to ${STATUS_LABELS[updated.status]}.`);
+        },
         onError: (err) => {
           if (err instanceof ApiError && err.status === 409) {
             setPendingTransition(null);
@@ -83,6 +88,9 @@ export function RequestDetailPage() {
 
   return (
     <article className="flex flex-col gap-4">
+      <p role="status" aria-live="polite" className="sr-only">
+        {announcement}
+      </p>
       <Link to="/requests" className="text-sm text-brand-700 hover:underline">
         ← Back to requests
       </Link>

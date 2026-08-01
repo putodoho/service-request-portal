@@ -9,12 +9,12 @@
   --color-status-open: #2563eb;
   --color-status-progress: #b45309;
   --color-status-resolved: #15803d;
-  --color-status-closed: #64748b;
+  --color-status-closed: #475569;
 
   --color-priority-critical: #b91c1c;
   --color-priority-high: #c2410c;
   --color-priority-medium: #1d4ed8;
-  --color-priority-low: #64748b;
+  --color-priority-low: #475569;
 }
 
 body {
