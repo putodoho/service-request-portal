@@ -4,16 +4,16 @@ A responsive Single-Page Application built with React and TypeScript for managin
 
 ## 📝 About the Documentation
 
-The comments throughout the codebase and this README were 
+The comments throughout the codebase and this README were
 structured and formatted with the help of an AI tool.
 
-All technical content, architecture decisions, project context, 
-and domain knowledge were provided by me. The AI was used 
-solely as an organisation and formatting tool, taking my 
-notes and instructions and turning them into a clear, 
+All technical content, architecture decisions, project context,
+and domain knowledge were provided by me. The AI was used
+solely as an organisation and formatting tool, taking my
+notes and instructions and turning them into a clear,
 consistent and readable structure.
 
-The code, logic, and technical decisions are entirely 
+The code, logic, and technical decisions are entirely
 my own work.
 
 ## Solution overview
