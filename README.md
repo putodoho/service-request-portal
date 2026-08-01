@@ -2,6 +2,20 @@
 
 A responsive Single-Page Application built with React and TypeScript for managing customer service requests, developed for the SDO Moçambique Web Developer technical challenge.
 
+## 📝 About the Documentation
+
+The comments throughout the codebase and this README were 
+structured and formatted with the help of an AI tool.
+
+All technical content, architecture decisions, project context, 
+and domain knowledge were provided by me. The AI was used 
+solely as an organisation and formatting tool, taking my 
+notes and instructions and turning them into a clear, 
+consistent and readable structure.
+
+The code, logic, and technical decisions are entirely 
+my own work.
+
 ## Solution overview
 
 The application lets an authenticated user list, search, filter, sort and paginate service requests, view the detail of a single request, create new requests and move a request forward through its lifecycle. All data interaction follows the contract defined in `api/openapi.yaml`, including the less obvious parts of it: optimistic concurrency control through the `version` field, validated status transitions and RFC 7807 (`problem+json`) error responses.
